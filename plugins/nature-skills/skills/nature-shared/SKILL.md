@@ -7,6 +7,7 @@ description: 共享资料包（供其他技能读取，勿单独调用）｜Inte
 
 Use this package only as a dependency of another installed Nature skill.
 
+- Load `core/reading-audit.md` on demand for screening, close reading, novelty checks and coverage reports.
 - Load the exact referenced file; do not preload the whole package.
 - Treat `core/` and `journal-formats/` as shared definitions, not standalone workflows.
 - Use `journal-formats/nature.md` only for the flagship journal Nature and
